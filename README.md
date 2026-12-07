@@ -81,8 +81,7 @@ I build production web apps end to end — auth, databases, APIs, and the interf
 ## GitHub, live
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=x1964&theme=tokyonight" width="49%" alt="Top languages by commit" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=x1964&theme=tokyonight" width="49%" alt="Top languages by repository" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=x1964&theme=tokyonight" width="100%" alt="Top languages by commit" />
 </p>
 
 <p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:1E3A8A,100:3B82F6&height=4" width="100%" alt="" /></p>
