@@ -1,4 +1,10 @@
-# Kareem Ibrahim
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1D4ED8&height=180&section=header&text=Kareem%20Ibrahim&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Kareem Ibrahim" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;Founder+of+Tribly;Next.js+%C2%B7+TypeScript+%C2%B7+Supabase&font=Fira+Code&center=true&width=560&height=45&color=58A6FF&vCenter=true&pause=1200" alt="Full-Stack Developer · Founder of Tribly" />
+</p>
 
 **Full-stack developer building web and AI products** · Founder of [Tribly](https://triblly.vercel.app) and [Kernel-Z](https://kernelz.vercel.app) · Alexandria, Egypt
 
@@ -49,6 +55,15 @@ I build production web apps end to end — auth, databases, APIs, and the interf
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+---
+
+## GitHub, live
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=x1964&theme=tokyonight&hide_border=true" alt="GitHub streak stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=x1964&theme=tokyonight" alt="Top languages by commit" height="165" />
+</p>
 
 ---
 
