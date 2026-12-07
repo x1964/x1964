@@ -4,7 +4,7 @@
 
 I build production web apps end to end — auth, databases, APIs, and the interface on top. My main stack is **Next.js, TypeScript, React, and Supabase**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://kareemibrahem.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://kareem-ibrahem.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kereemibrahem)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kareemibrahem356@gmail.com)
 
