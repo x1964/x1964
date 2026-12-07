@@ -1,39 +1,55 @@
-# Hey, I'm Kareem Ibrahim 👋
+# Kareem Ibrahim
 
-**Self-Taught Full-Stack Developer & Product Builder** · Alexandria, Egypt  
-Building real, user-facing web and AI products with **Next.js, TypeScript, React, and Supabase** since 2020.
+**Full-stack developer building web and AI products** · Founder of [Tribly](https://triblly.vercel.app) and [Kernel-Z](https://kernelz.vercel.app) · Alexandria, Egypt
 
-[[https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white]](https://kareemibrahem.vercel.app/) [[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/kereemibrahem) [[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white]](mailto:kareemibrahem356@gmail.com)
+I build production web apps end to end — auth, databases, APIs, and the interface on top. My main stack is **Next.js, TypeScript, React, and Supabase**.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](https://kareemibrahem.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kereemibrahem)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kareemibrahem356@gmail.com)
 
 ---
 
-### 🚀 Featured Products & Impact
+## What I'm building
 
-| Project | Role & Stack | Traction & Highlights |
+**[Tribly](https://triblly.vercel.app)** — an interest-first social app. Pick what you love, see exactly who shares it, and meet in a tribe. Built with Next.js, TypeScript and Supabase, starting in Alexandria.
+
+**[Kernel-Z](https://kernelz.vercel.app)** — the software studio I founded, building web, mobile, cloud and AI products for clients.
+
+---
+
+## Selected projects
+
+| Project | What it does | Stack |
 | :--- | :--- | :--- |
-| **[Tribly](https://triblly.vercel.app/)** | Founder & Full-Stack · `Next.js` `Supabase` `PostgreSQL` | Interest-based community platform with Row Level Security & messaging — **~450 registered users** |
-| **[EduMind](https://edumindapp.vercel.app/)** | Founder & Full-Stack · `Next.js` `TypeScript` `Gemini API` | AI study platform converting PDF/DOCX/TXT into quizzes, summaries & mind maps — **100+ users in Month 1** |
-| **[NARQA Academy](https://narqaacademy.com/)** | Freelance Full-Stack · `Next.js` `React` `Supabase` | Complete bilingual (AR/EN) LMS, admin dashboard & live meetings — **shipped in ~2.5 weeks** |
-| **[Driftspace](https://driftspace-app.vercel.app/)** | Creator · `TypeScript` | Open-source productivity workspace focused on clarity and deep work |
-| **[Kernelz](https://kernelz.vercel.app/)** | Founder | Software development initiative delivering production web platforms |
+| **[Tribly](https://triblly.vercel.app)** | Interest-first social app: discover people by shared interests, join communities and meetups | `Next.js` `TypeScript` `Supabase` |
+| **[EduMind](https://edumindapp.vercel.app)** | Turns study files into explanations, summaries, quizzes and mind maps, in Arabic and English | `Next.js` `TypeScript` `Gemini API` |
+| **[Driftspace](https://driftspace-app.vercel.app)** | Open-source personal workspace: notes, todos, timers and habits on one infinite canvas | `TypeScript` `React` |
+| **[Kernel-Z](https://kernelz.vercel.app)** | Client software studio: web, mobile, cloud and AI delivery | `Next.js` `Node.js` |
 
 ---
 
-### 🛠️ Core Tech Stack
+## Tech I work with
 
-**Languages & Frontend**  
-[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white] [https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black] [https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white] [https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB] [https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white] [https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white]
+**Frontend**
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
-**Backend, Databases & Cloud**  
-[https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white] [https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white] [https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white] [https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white] [https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white] [https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white]
+**Backend & data**
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
-**Testing, Security & Workflow**  
-[https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white] [https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white] [https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white] [https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white]
+**Tools**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
 ---
 
-### 📊 GitHub Activity
-
-[https://github-readme-stats.vercel.app/api?username=x1964&show_icons=true&theme=tokyonight&hide_border=true] [https://github-readme-stats.vercel.app/api/top-langs/?username=x1964&layout=compact&theme=tokyonight&hide_border=true]
-
-> 💡 *Build. Learn. Ship. Repeat.*
+<sub>Build. Learn. Ship. Repeat.</sub>
