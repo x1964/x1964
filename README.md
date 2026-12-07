@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1D4ED8&height=180&section=header&text=Kareem%20Ibrahim&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Kareem Ibrahim" />
+  <img src="https://capsule-render.vercel.app/api?type=wave&color=0:0F172A,50:1E3A8A,100:3B82F6&height=200&section=header&text=Kareem%20Ibrahim&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=40" alt="Kareem Ibrahim" />
 </p>
 
 <p align="center">
@@ -61,8 +61,8 @@ I build production web apps end to end — auth, databases, APIs, and the interf
 ## GitHub, live
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=x1964&theme=tokyonight&hide_border=true" alt="GitHub streak stats" height="165" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=x1964&theme=tokyonight" alt="Top languages by commit" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=x1964&theme=tokyonight" alt="Top languages by commit" height="175" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=x1964&theme=tokyonight" alt="Top languages by repository" height="175" />
 </p>
 
 ---
